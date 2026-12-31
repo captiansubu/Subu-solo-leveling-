@@ -31,9 +31,9 @@ jobs:
           unzip -o "$ZIP_FILE" -d .
 
       - name: Generate Android project
-        run: flutter create . --platforms=android
+        run: flutter create . --project-name subu_solo_leveling --platforms=android
 
-      - name: Get dependencies
+      - name: Get dependenci
         run: flutter pub get
 
       - name: Build APK
